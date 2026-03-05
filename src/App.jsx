@@ -297,10 +297,10 @@ function LandingScreen({ allQ, onPick, onAdmin }) {
       <TopBar onAdmin={onAdmin} />
 
       <div className="heroBlock">
-        <p className="eyebrow">ZIMBABWE EDUCATIONAL TECHNOLOGY INSTITUTE</p>
-        <h1 className="heroH1">Welcome to<br /><span className="gold">EduQuiz Zimbabwe</span></h1>
+        <p className="eyebrow"> EDUCATIONAL TECHNOLOGY </p>
+        <h1 className="heroH1">Welcome to<br /><span className="gold">EduQuiz </span></h1>
         <p className="heroSub">
-          Trusted by educators and learners across Zimbabwe for over 20 years.<br className="hideMobile" />
+          This is just a demo project.<br className="hideMobile" />
           Select your education level below to begin your assessment.
         </p>
       </div>
@@ -366,7 +366,7 @@ function LandingScreen({ allQ, onPick, onAdmin }) {
       </div>
 
       <footer className="footer">
-        © {YEAR} EduQuiz Zimbabwe · Zimbabwe Educational Technology Institute · All Rights Reserved
+        © {YEAR} EduQuiz  ·  · All Rights Reserved
       </footer>
     </div>
   )
